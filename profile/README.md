@@ -45,32 +45,34 @@ packages on nuget.org. Other sites using the name are not Vericairn's.
 Vericairn is published on [GitHub Releases](https://github.com/Vericairn/vericairn/releases) as unsigned developer
 builds. Nothing is code-signed or notarized yet, so verify every download against its checksum.
 
-- The current published release is [0.9.4](https://github.com/Vericairn/vericairn/releases/tag/v0.9.4), published
-  on November 24, 2026: self-contained archives of the command line and of Workbench for Linux, macOS and Windows,
-  on x64 and arm64, with `SHA256SUMS`, a software bill of materials, the third-party notices and its
-  documentation set.
-- Its [install guide](https://github.com/Vericairn/vericairn/blob/v0.9.4/docs/releases/0.9.4/install.md) covers
+- The current published release is [0.9.5](https://github.com/Vericairn/vericairn/releases/tag/v0.9.5), published
+  on December 11, 2026: self-contained archives of the command line, of Workbench and of the self-run relay for
+  Linux, macOS and Windows, on x64 and arm64, with `SHA256SUMS`, a software bill of materials, the third-party
+  notices and its documentation set.
+- Its [install guide](https://github.com/Vericairn/vericairn/blob/v0.9.5/docs/releases/0.9.5/install.md) covers
   Linux, macOS and Windows, checking a download, Workbench, the MCP server, NuGet installation and upgrading an
   estate.
 - The [documentation sets](https://github.com/Vericairn/vericairn/blob/main/docs/releases/README.md) of the
   releases from 0.2.0 on are kept in the repository.
 
-0.9.4 follows 0.9.3 and readies an estate for work that goes on between the commands a person runs. A flow's
-step takes its timing and may end in a decision among named paths, and standing agents carry the occurrences their
-triggers make due within their caps, every possibility, question or publication request they raise waiting for
-someone else; each is still taken one step per command. Concurrent assignments are compared by their permitted
-paths, agent sessions keep presence leases, the operator answers open asks in one signed act, an observer that
-stops reporting becomes attention, progress is kept at a target such as a GitHub discussion, and an upgrade
-records a restore point and states the way back. Its notes open with
-[Security](https://github.com/Vericairn/vericairn/blob/v0.9.4/docs/releases/0.9.4/release-notes.md#security),
-which describes three corrections: running git on a repository Vericairn did not create no longer lets that
-repository's configuration start a program, the secret scan of a checked push no longer applies an ignore file
-found in the clone, and every program Vericairn starts is started by its resolved absolute path. 0.9.3, before
-it, corrected what the estates running 0.9.2 reported: presence prompts announced and counted, required merge
-queues and a command that names an estate's first authority. 0.9.2 let a goal run a declared flow, routed one
-step per command, signed an estate's history with checkpoints, added an event journal, MCP over Streamable HTTP
-and keyword search, and moved every distributable to the .NET 10.0.15 runtimes on .NET SDK 10.0.404, which 0.9.4
-keeps. 0.9.1 let a worker run
+0.9.5 follows 0.9.4. It extends Remote and network MCP and checks what a worker can hold, read and send before
+dispatch. On a paired phone, Remote reviews goal and run interventions against the exact current subject, hands an
+exact task to Workbench, follows private notices with quiet hours and content-free alerts, and can reach the
+runtime through a self-run relay, with Remote and Workbench showing which path a connection used. Network MCP
+gains an opt-in HTTPS listener for OAuth clients and the stateless `2026-07-28` protocol revision. Admission checks
+the combination of private holds, outside reads and unattended sends before a run starts, and a checked push, pull
+request opening or merge can stop for the operator's exact, signed review. The framework-dependent command line can
+run on .NET 11, and the archives are built with .NET SDK 10.0.405 and embed the 10.0.16 runtimes. Its
+[release notes](https://github.com/Vericairn/vericairn/blob/v0.9.5/docs/releases/0.9.5/release-notes.md) have no
+Security section. 0.9.4, before it, readied an estate for work that goes on between the commands a person runs:
+step timing, decision steps and standing agents, each still taken one step per command, and its
+[Security](https://github.com/Vericairn/vericairn/blob/v0.9.4/docs/releases/0.9.4/release-notes.md#security)
+section describes three corrections to how Vericairn runs git, scans a checked push for secrets and starts
+programs. 0.9.3 corrected what the estates running 0.9.2 reported: presence prompts announced and counted,
+required merge queues and a command that names an estate's first authority. 0.9.2 let a goal run a declared flow,
+routed one step per command, signed an estate's history with checkpoints, added an event journal, MCP over
+Streamable HTTP and keyword search, and moved every distributable to the .NET 10.0.15 runtimes on .NET SDK
+10.0.404. 0.9.1 let a worker run
 prepare its workspace before the agent starts. 0.9.0 brought Remote, the phone companion for iOS and Android, as a
 developer build; release lines, channels and cadence, the disclosure hold and blocked terms; requested progress
 and a redacted support bundle; guides for running Vericairn with people only, with people and agents, and with
@@ -78,24 +80,24 @@ agents only, and for connecting LangGraph, CrewAI and AutoGen agents over MCP; a
 [example estate](https://github.com/Vericairn/vericairn-example-estate) that shows the whole loop. 0.8.4 added document
 templates, saved prompts and closing finished work in one signed action, and 0.8.0 added estate policies and recurring
 duties, readable views, cancellable client operations and checked pull requests and merges.
-The [documentation set](https://github.com/Vericairn/vericairn/blob/v0.9.4/docs/releases/0.9.4/README.md)
+The [documentation set](https://github.com/Vericairn/vericairn/blob/v0.9.5/docs/releases/0.9.5/README.md)
 gives the published behavior and limits. The earlier 0.7.0 and 0.8.1 candidates were withdrawn before
 publication.
 
-All eight packages are available at 0.9.4 on nuget.org: `dotnet-vc`, `Vericairn`, `Vericairn.Daemon`,
+All eight packages are available at 0.9.5 on nuget.org: `dotnet-vc`, `Vericairn`, `Vericairn.Daemon`,
 `Vericairn.Mcp`, `Vericairn.Protocol`, `Vericairn.Records`, `Vericairn.Runtime` and `Vericairn.Sdk`.
 With the .NET 10 SDK:
 
 ```sh
-dotnet tool install --global dotnet-vc --version 0.9.4
+dotnet tool install --global dotnet-vc --version 0.9.5
 dotnet vc version
 ```
 
-In a .NET 10 project, `dotnet add package Vericairn --version 0.9.4` adds the SDK front door and its client,
+In a .NET 10 project, `dotnet add package Vericairn --version 0.9.5` adds the SDK front door and its client,
 protocol and record dependencies. The NuGet tool is framework-dependent and includes neither Workbench nor
 the macOS Secure Enclave helper; use the archives for those components. From 0.9.2 the
 [official MCP Registry](https://registry.modelcontextprotocol.io/) lists the MCP server as
-`io.github.Vericairn/vericairn`, now at 0.9.4.
+`io.github.Vericairn/vericairn`, now at 0.9.5.
 
 ## Status
 
@@ -119,18 +121,18 @@ remain planned Pro work. Alongside stand-in tests, seven live runs qualified the
 0.7.3 for the tested configuration. The fifth ran at `max` effort, recorded usage and a signed attempt and result
 through MCP, and made the permitted file change. The seventh, on macOS, committed the permitted change in its own workspace
 repository, and its branch was audited and fetched into the registered clone for review. This does not qualify
-other harness or platform combinations. 0.9.4's Codex baselines, unchanged from 0.9.0, are `0.159.0-alpha.12.1`,
+other harness or platform combinations. 0.9.5's Codex baselines, unchanged from 0.9.0, are `0.159.0-alpha.12.1`,
 `0.163.0-alpha.10.2` (the build the desktop app bundles, observed in one live run on macOS) and `0.163.0`; Claude
 Code's is `2.1.296`.
 Native runs require machine-local configuration and an admitted exact harness version; generic dispatch is refused.
 Saved paired connections are used through the SDK, with no paired-runtime chooser in Workbench.
 
 Remote, the phone companion for iOS and Android, is a
-[developer build](https://github.com/Vericairn/vericairn/blob/v0.9.4/docs/releases/0.9.4/remote.md):
-it is built from source, it is not distributed through the App Store or Google Play, and no real-device
-qualification is recorded.
+[developer build](https://github.com/Vericairn/vericairn/blob/v0.9.5/docs/releases/0.9.5/remote.md):
+it is built from source and it is not distributed through the App Store or Google Play. Developer builds were
+exercised on an Android phone and an iPhone for 0.9.5; Remote's qualification on real phones is planned for 0.9.6.
 
-In 0.9.4 the command line is qualified on linux-x64, osx-arm64 and win-x64, where the release's tests ran; its
+In 0.9.5 the command line is qualified on linux-x64, osx-arm64 and win-x64, where the release's tests ran; its
 linux-arm64, osx-x64 and win-arm64 builds are provided but have not been run. Workbench is not qualified on any
 platform. The release's documentation set lists its known limitations.
 
