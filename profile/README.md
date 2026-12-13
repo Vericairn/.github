@@ -130,7 +130,7 @@ Saved paired connections are used through the SDK, with no paired-runtime choose
 Remote, the phone companion for iOS and Android, is a
 [developer build](https://github.com/Vericairn/vericairn/blob/v0.9.5/docs/releases/0.9.5/remote.md):
 it is built from source and it is not distributed through the App Store or Google Play. Developer builds were
-exercised on an Android phone and an iPhone for 0.9.5; Remote's qualification on real phones is planned for 0.9.6.
+exercised on an Android phone and an iPhone for 0.9.5; Remote's qualification on real phones is planned for 0.9.7.
 
 In 0.9.5 the command line is qualified on linux-x64, osx-arm64 and win-x64, where the release's tests ran; its
 linux-arm64, osx-x64 and win-arm64 builds are provided but have not been run. Workbench is not qualified on any
