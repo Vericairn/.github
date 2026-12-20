@@ -57,16 +57,17 @@ builds. Nothing is code-signed or notarized yet, so verify every download agains
 
 0.9.6 is a patch of 0.9.5 with three fixes found while running Vericairn's own estate on 0.9.5. A checked push,
 pull request opening, merge or observation, and the operator actions that carry them, check their deadline only at
-safe points before an effect is dispatched, so a change that keeps reporting progress is never stopped; the first
+safe points before an effect is dispatched, and a change that keeps reporting progress is never stopped; the first
 presence prompt on a device names that device, and a push from a clone that lacks the remote's head of its target
 is refused before anything is pushed. One command reads each pinned commit of a registered clone once, so an estate
 check and the judgments of a record write fit their deadlines on a large estate, and an estate's bootstrap, once
 refreshed, unpacks a release on Windows without `unzip`. Its
 [release notes](https://github.com/Vericairn/vericairn/blob/v0.9.6/docs/releases/0.9.6/release-notes.md) have no
 Security section. 0.9.5, before it, extended Remote and network MCP and checked what a worker can hold, read and
-send before dispatch: Remote reviews goal and run interventions and can reach the runtime through a self-run relay,
-network MCP gained an opt-in HTTPS listener for OAuth clients, a checked push, pull request opening or merge can
-stop for the operator's exact, signed review, and the archives moved to .NET SDK 10.0.405 and the 10.0.16 runtimes.
+send before dispatch: Remote gained reviews of goal and run interventions and a way to reach the runtime through a
+self-run relay, network MCP gained an opt-in HTTPS listener for OAuth clients, a checked push, pull request opening or
+merge gained a stop for the operator's exact, signed review, and the archives moved to .NET SDK 10.0.405 and the
+10.0.16 runtimes.
 0.9.4 readied an estate for work that goes on between the commands a person runs: step timing, decision steps and
 standing agents, each still taken one step per command, and its
 [Security](https://github.com/Vericairn/vericairn/blob/v0.9.4/docs/releases/0.9.4/release-notes.md#security)
