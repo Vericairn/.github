@@ -55,7 +55,7 @@ builds. Nothing is code-signed or notarized yet, so verify every download agains
 - The [documentation sets](https://github.com/Vericairn/vericairn/blob/main/docs/releases/README.md) of the
   releases from 0.2.0 on are kept in the repository.
 
-0.9.6 is a patch of 0.9.5 with three fixes found while running Vericairn's own estate on 0.9.5. A checked push,
+0.9.6 is a patch of 0.9.5 with three fixes found in Vericairn's own estate on 0.9.5 and in its CI. A checked push,
 pull request opening, merge or observation, and the operator actions that carry them, check their deadline only at
 safe points before an effect is dispatched, and a change that keeps reporting progress is never stopped; the first
 presence prompt on a device names that device, and a push from a clone that lacks the remote's head of its target
