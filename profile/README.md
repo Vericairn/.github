@@ -121,8 +121,10 @@ views. Context tokens remain unknown without a qualified local tokenizer. The lo
 0.9.0 and disabled by default; it runs only where the operator admits it on a machine.
 
 Community retains goals and independent evaluations, roster routing and asks, progress reporting, coding-agent
-launchers and local-network pairing. It dispatches one goal step at a time; multi-step planning and scheduling
-remain planned Pro work. Alongside stand-in tests, seven live runs qualified the Codex worker path carried by
+launchers and local-network pairing. It dispatches one goal step per command. In the planned 0.10.x series,
+Standard and Pro carry a run from step to step at the times its steps declare, stopping only where a person
+holds the role, a reserved act has no grant, or attention is needed. Multi-machine resource scheduling for both
+editions is on the backlog. Alongside stand-in tests, seven live runs qualified the Codex worker path carried by
 0.7.3 for the tested configuration. The fifth ran at `max` effort, recorded usage and a signed attempt and result
 through MCP, and made the permitted file change. The seventh, on macOS, committed the permitted change in its own workspace
 repository, and its branch was audited and fetched into the registered clone for review. This does not qualify
