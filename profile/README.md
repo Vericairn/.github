@@ -133,8 +133,9 @@ other harness or platform combinations. 0.9.6's Codex baselines, unchanged from 
 `0.163.0-alpha.10.2` (the build the desktop app bundles, observed in one live run on macOS) and `0.163.0`; Claude
 Code's is `2.1.296`.
 Native runs require machine-local configuration and an admitted exact harness version; generic dispatch is refused.
-A saved paired connection is opened from Workbench's opening screen or used through the SDK; on a computer,
-pairing itself is done on the command line.
+A saved paired connection is opened from Workbench's opening screen, used through the SDK or, for an agent's or a
+service's device, bridged to a local MCP client with `vericairn mcp serve --connection`. Workbench has no pairing
+form; pair a computer through the command line.
 
 Remote, the phone companion for iOS and Android, is a
 [developer build](https://github.com/Vericairn/vericairn/blob/v0.9.6/docs/releases/0.9.6/remote.md):
