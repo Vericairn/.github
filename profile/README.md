@@ -110,7 +110,8 @@ Released, in the Community edition:
 
 - **The command line**, `vericairn`, for people and scripts. It includes `vericairn mcp serve`, a Model Context
   Protocol server through which coding agents work in an estate. The live worker observation below has a narrow scope.
-- **The daemon**, which owns an estate's live state and serves it to clients on the same machine.
+- **The daemon**, which owns an estate's live state and serves it to clients on the same machine and, where the
+  operator turns that on, to paired devices and network MCP clients.
 - **The SDK**, the typed .NET client of the daemon's API.
 - **Workbench**, the desktop application, a client of the daemon.
 
@@ -132,7 +133,8 @@ other harness or platform combinations. 0.9.6's Codex baselines, unchanged from 
 `0.163.0-alpha.10.2` (the build the desktop app bundles, observed in one live run on macOS) and `0.163.0`; Claude
 Code's is `2.1.296`.
 Native runs require machine-local configuration and an admitted exact harness version; generic dispatch is refused.
-Saved paired connections are used through the SDK, with no paired-runtime chooser in Workbench.
+A saved paired connection is opened from Workbench's opening screen or used through the SDK; on a computer,
+pairing itself is done on the command line.
 
 Remote, the phone companion for iOS and Android, is a
 [developer build](https://github.com/Vericairn/vericairn/blob/v0.9.6/docs/releases/0.9.6/remote.md):
